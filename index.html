@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+@keyframes zoomInOut {
+  0% { transform: scale(1);}
+  40% { transform: scale(1.18);}
+  60% { transform: scale(1.18);}
+  100% { transform: scale(1);}
+}
+.zoom {
+  animation: zoomInOut 0.5s;
+}
+</style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <div class="wrapper">
+        <div class="cover cover-left"></div>
+        <div class="cover cover-right "></div>
+        
+         <div class="book">
+            <!-- Profile page (always first, left side) -->
+            <div class="book-page page-left">
+                <div class="profile-page">
+                    <img src="Thanu.jpg" alt="" id="profile-img" style="cursor:pointer;">
+                    <h1 style="color: gray;">Thanushree T U</h1>
+                    <h3 style="color: green;">Front End Developer</h3>
+                    <div class="social-media">
+                        <a href="https://www.linkedin.com/in/thanushree-tu/" target="_blank"><i class='bx bxl-linkedin-square'></i></a>   
+                        <a href="https://github.com/thanushreearas" target="_blank"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.youtube.com/@GirlGamer-kannada" target="_blank"><i class='bx bxl-youtube'></i></a>
+                  
+                    </div>
+                    <p>Hi, I am Thanushree T U, a Front End Developer with a passion for creating dynamic and responsive web applications.
+                         I specialize in both front-end and back-end development, ensuring seamless user experiences.</p>
+                    <div class="btn-box">
+                        <a href="resume.pdf" class="btn">Resume</a>
+                        <a href="#" class="btn contact-me">Contact Me</a>
+                    </div>
+                     
+                </div>
+            </div>
+
+            <!-- Page 1: Internship & Major Project (front), Education (back) -->
+            <div class="book-page page-right turn" id="turn-1">
+
+                <div class="page-front">
+                    <h1 class="title" style="color: purple;">Internship</h1>
+
+                    <div class="workeduc-box">
+                        <div class="workeduc-content">
+                            <span class="year">
+                                <i class='bx bxs-calendar'></i> 15/4/2025 - 27/5/2025
+                            </span>
+                            <h3 style="color: green;">Company- Sailli Viroha</h3>
+                            <p>"In this project, I developed a CRM (Customer Relationship Management) system using HTML, CSS, and JavaScript. Additionally, I designed and integrated survey forms to collect and manage customer feedback effectively."</p>
+                            <a href="Intership.jpg" target="_blank" class="live-link">
+                                <i class='bx bx-image'></i> View Photo
+                            </a>
+                        </div>
+
+                        <div class="workeduc-content">
+                            <h1 class="title" style="color: purple;">Projects</h1>
+                            <h3 style="color: green;">Library Management System</h3>
+                            <h5 style="color: gray;">Major Project</h5>
+                            <p>"In this project, I developed a Library Management System using Java and MySQL database. The system efficiently manages book inventory, 
+                                member registration, and tracks book lending and return processes with automated fine calculations for overdue books."</p>
+                          <a href="https://github.com/thanushreearas/library-management-system" target="_blank" class="live-link">
+                           <i class='bx bxl-github'></i> GitHub
+                          </a>    
+                        </div>
+                    </div>
+                
+                    <span class="number-page">1</span>
+
+                    <span class="nextprev-btn" data-page="turn-1">
+                        <i class="bx bx-chevron-right"></i>
+                    </span>
+                </div> 
+
+                <div class="page-back">
+                    <h1 class="title" style="color: purple;">Education</h1>
+                    <br>
+
+
+                    <div class="workeduc-box">
+                        <div class="workeduc-content">
+                            <span class="year">
+                                <i class='bx bxs-calendar'></i> 2024-2021
+                            </span>
+                            <h3 style="color: green;">BCA (Bachelor of Computer Applications)</h3>
+                            <p>Vidyavahini First Grade College under Tumkur University<br>cgpa: 8.62</p>
+                        </div>
+                        <br>
+                        <div class="workeduc-content">
+                            <span class="year">
+                                <i class='bx bxs-calendar'></i> 2021-2019
+                            </span>
+                            <h3 style="color: green;">PU (Pre University)</h3>
+                            <p>Vidyanidhi Ind PU College (Tumkur)<br>Percentage: 85%</p>
+                        </div>
+                        <br>
+                        <div class="workeduc-content">
+                            <span class="year">
+                                <i class='bx bxs-calendar'></i> 2019
+                            </span>
+                            <h3 style="color: green;">SSLC (Secondary School Leaving Certificate)</h3>
+                            <p>Vidya English Medium High School (Tumkur)<br>Percentage: 83%</p>
+                        </div>
+                    </div>
+
+                    <span class="number-page">2</span>
+
+                    <span class="nextprev-btn back turn" data-page="turn-1">
+                        <i class="bx bx-chevron-left"></i>
+                    </span>
+                </div>
+            </div>
+
+
+            <!-- Page 2: Courses & Certificates (front), Skills (back) -->
+            <div class="book-page page-right turn" id="turn-2">
+
+                <div class="page-front">
+                    <h1 class="title" style="color: purple;">My Courses And Certificates</h1>
+
+                    <div class="services-section">
+                        <div class="services-content">
+                            <p style="color: green;">Core Java, HTML and CSS</p>
+                          <h5><a href="tns.png" target="_blank" style="color: rgb(61, 58, 58);">TNSIF Foundation with Capgemini</a></h5>
+                            <h5><a href="jbesant.png" target="_blank" style="color: rgb(61, 58, 58);">Besant Technologies</a></h5>
+                            <h5>
+                                <a href="jscaler.png" target="_blank" style="color: rgb(61, 58, 58);">
+                                    Scaler 
+                                </a>
+                            </h5>
+                        </div>
+                        <div class="services-content">
+                            <p style="color: green;">Women's Day Coding Challenge</p>
+                            <h5><a href="datanaukri.png" target="_blank" style="color: rgb(61, 58, 58);">Techquezt #17- Databases</a></h5>
+                            <h5><a href="nauki.png" target="_blank" style="color: rgb(61, 58, 58);">Naukri Campus</a></h5>
+                        </div>
+                        <div class="services-content">
+                            <p style="color: green;">Basics of python</p>
+                            <h5><a href="pinfosys.png" target="_blank" style="color: rgb(61, 58, 58);">Infosys Springboard</a></h5>
+                            <h5><a href="pscaler.png" target="_blank" style="color: rgb(61, 58, 58);">Scaler</a></h5>
+                        </div>
+                        <div class="services-content">
+                            <p style="color: green;">Sql for beginners</p>
+                            <h5><a href="sscaler.png" target="_blank" style="color: rgb(61, 58, 58);">Scaler</a></h5>
+                        </div>     
+                        <div class="services-content">
+                            <p style="color: green;">Introduction to MEAN Stack</p>
+                            <h5><a href="mean.png" target="_blank" style="color: rgb(61, 58, 58);">Simplilearn</a></h5>
+                        </div>
+                        <div class="services-content">
+                            <p style="color: green;">Introduction to Flutter Course</p>
+                            <h5><a href="flutter.png" target="_blank" style="color: rgb(61, 58, 58);">Simplilearn</a></h5>
+                        </div>
+                    </div>
+                    <span class="number-page">3</span>
+
+                    <span class="nextprev-btn" data-page="turn-2">
+                        <i class="bx bx-chevron-right"></i>
+                    </span>
+                </div>
+                <div class="page-back">
+                    <h1 class="title" style="color: purple;">My Skills</h1>
+                    <div class="skills-section">
+                        <div class="skills-group">
+                            <h3 style="color: green;">Front-End</h3>
+
+                            <div class="skills-grid">
+                                <span class="skill-box" data-skill="HTML"><i class='bx bxl-html5'></i>HTML</span>
+                                <span class="skill-box" data-skill="CSS"><i class='bx bxs-file-css'></i>CSS</span>
+                                <span class="skill-box" data-skill="JS"><i class='bx bxl-javascript'></i>JS</span>
+                            </div>
+
+                        </div>
+
+                        <br>
+                        <div class="skills-group">
+                            <br>
+                            <h3 style="color: green;">Back-End</h3>
+                            <div class="skills-grid">
+                                <span class="skill-box" data-skill="Python"><i class='bx bxl-python'></i>Python</span>
+                                <span class="skill-box" data-skill="Java"><i class='bx bxl-java'></i>Java</span>
+                                <span class="skill-box" data-skill="MySQL"><i class='bx bxl-postgresql'></i>MySQL</span>
+                            </div>
+                        </div>
+                        <br>
+                        <br>
+                        <div class="skills-group">
+                            <br>
+                            <h3 style="color: green;">UI/UX Design</h3>
+                            <div class="skills-grid">
+                                <span class="skill-box" data-skill="Flutter"><i class='bx bxl-flutter'></i>Flutter</span>
+                                <span class="skill-box" data-skill="Canva"><i class="bx bxl-canva"></i>canva</span>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div id="skillModal" class="modal" style="display:none; position:absolute; z-index:1000; width:300px; max-width:90%; background:rgba(0,0,0,0.0);">
+                <div class="modal-content" style="background:#fff; padding:16px; border-radius:8px; min-width:180px; max-width:100%; position:relative; box-shadow:0 2px 16px rgba(0,0,0,0.2);">
+                 <span id="closeModal" style="position:absolute; top:8px; right:12px; cursor:pointer; font-size:20px;">&times;</span>
+                  <h2 id="modalSkillTitle" style="margin-top:0; font-size:1.2em;"></h2>
+                  <p id="modalSkillDesc" style="margin-bottom:0;"></p>
+                       </div>
+                        </div>
+
+                   
+                    <span class="number-page">4</span>
+
+                    <span class="nextprev-btn back" data-page="turn-2">
+                        <i class="bx bx-chevron-left"></i>
+                    </span>
+                </div>
+            </div>
+
+
+
+            <!-- Page 3: Mini Projects (front), Contact (back) -->
+            <div class="book-page page-right turn" id="turn-3">
+
+                <div class="page-front">
+                    <h1 class="title"style="color: purple;">Projects</h1>
+                    <h4 class="title" style="color: rgb(225, 30, 63);">Mini Projects</h4>
+                
+
+                    <div class="info-box">
+                        <div class="info-title">
+                            <h3 style="color: green;">Project Title: Digital clock</h3>
+                            
+                        </div>
+                        <p>
+                            <strong style="color: orangered;"> Technology Stack:</strong><br>
+                            Programming Language:  HTML,CSS and JavaScript<br>
+                            <strong style="color: rgb(86, 86, 5);">Core Functionality:</strong><br>
+                            1. Displays current time in digital format.<br>
+                            2. Updates every second.<br>
+                            3. Provides a simple and intuitive user interface.<br>
+                        </p>
+                         <a href="https://codesandbox.io/p/sandbox/github/thanushreearas/Digital-Clock" target="_blank" class="live-link">
+                           <span class="live-icon">🚀</span> Live
+                        </a>
+
+                    </div>
+                    <br>
+                    <div class="info-box">
+                        <div class="info-title">
+                            <h3 style="color: green;">Project Title: PU Commerce Course details</h3>
+                        </div>
+                        <p>
+                            <strong style="color: orangered;">Technology Stack:</strong><br>
+                            Programming Language: C Program<br>
+                            <strong style="color: rgb(86, 86, 5);">Core Functionality:</strong><br>
+                            1. Displays details of PU Commerce courses.<br>
+                            2. Provides information on subjects, duration, and eligibility.<br>
+                            3. Allows users to navigate through different course options.<br>
+                        </p>
+                        <a href="https://github.com/thanushreearas/Course-Management-using-C" target="_blank" class="live-link">
+                           <i class='bx bxl-github'></i> GitHub
+                        </a>
+                    </div>
+
+                    <span class="number-page">5</span>
+
+                    <span class="nextprev-btn" data-page="turn-3">
+                        <i class='bx bx-chevron-right'></i>
+                    </span>
+
+                </div>
+
+
+             <div class="page-back">
+                    <h1 class="title" style="color: purple;">Contact Me</h1>
+
+                    <div class="contact-box">
+                <form action="https://api.web3forms.com/submit" method="POST">
+                  <input type="hidden" name="access_key" value="872c8074-40b9-47fe-a3b2-6a91e14af129">
+                  <input type="text" class="field" name="full_name" placeholder="Full Name" required>
+                  <input type="email" class="field" name="email" placeholder="Email Address" required>
+                  <textarea name="message" cols="30" rows="10" class="field" placeholder="Your Message" required></textarea>
+                  <input type="hidden" name="redirect" value="https://web3forms.com/success">
+                  <input type="submit" class="btn" value="Send Message">
+            </form>
+                    </div>
+
+                    <span class="number-page">6</span>
+
+                    <span class="nextprev-btn back" data-page="turn-3">
+                        <i class="bx bx-chevron-left"></i> 
+                    </span>
+
+                   <a href="#" class="back-profile">
+
+                        <p>profile</p>
+                        <i class="bx bxs-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+   </div> <!-- end of .wrapper -->
+    
+
+<script src="script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var img = document.getElementById('profile-img');
+    var img1 = "Thanu.jpg";
+    var img2 = "channels4_profile.jpg";
+    var showingImg1 = true;
+    img.onclick = function() {
+        img.classList.remove('zoom');
+        void img.offsetWidth;
+        img.classList.add('zoom');
+        // Toggle image source using state variable
+        if (showingImg1) {
+            img.src = img2;
+        } else {
+            img.src = img1;
+        }
+        showingImg1 = !showingImg1;
+    };
+    img.addEventListener('animationend', function() {
+        img.classList.remove('zoom');
+    });
+
+    // Skill info data
+    const skillInfo = {
+      HTML: "HTML (HyperText Markup Language) is the standard markup language for creating web pages.",
+      CSS: "CSS (Cascading Style Sheets) is used to style and layout web pages.",
+      JS: "JavaScript is a programming language for interactive web pages.",
+      Python: "Python is a versatile, high-level programming language.",
+      Java: "Java is a popular, object-oriented programming language.",
+      MySQL: "MySQL is an open-source relational database management system.",
+      Flutter: "Flutter is a UI toolkit for building natively compiled apps.",
+      Canva: "Canva is a graphic design platform for creating visual content."
+    };
+
+    // Show/hide skill info below skill on click
+    document.querySelectorAll('.skill-box').forEach(box => {
+      box.addEventListener('click', function() {
+        // Remove any existing info
+        document.querySelectorAll('.skill-info-inline').forEach(el => el.remove());
+        // Create info element
+        const skill = this.getAttribute('data-skill');
+        const info = document.createElement('div');
+        info.className = 'skill-info-inline';
+        info.style.cssText = 'background:#ffe4f7; color:#222; border-radius:6px; margin:6px 0 0 0; padding:8px 12px; font-size:0.98em; box-shadow:0 2px 8px rgba(0,0,0,0.06); position:relative;';
+        info.innerHTML = `
+          <span style="position:absolute; top:4px; right:10px; cursor:pointer; font-size:1.1em;" class="close-skill-info">&times;</span>
+          ${skillInfo[skill] || "No description available."}
+        `;
+        this.parentNode.appendChild(info);
+
+        // Close handler
+        info.querySelector('.close-skill-info').onclick = function() {
+          info.remove();
+        };
+      });
+    });
+});
+</script>
+
+
+<div id="skillInfoModal" style="display:none; position:fixed; left:0; top:0; width:100vw; height:100vh; background:rgba(0,0,0,0.3); z-index:3000; align-items:center; justify-content:center;">
+  <div style="background:#fff; padding:24px 20px 16px 20px; border-radius:10px; min-width:220px; max-width:90vw; text-align:center; position:relative;">
+    <span id="closeSkillInfoModal" style="position:absolute; top:8px; right:16px; font-size:22px; cursor:pointer;">&times;</span>
+    <h2 id="skillInfoTitle" style="margin-top:0; font-size:1.2em;"></h2>
+    <p id="skillInfoDesc" style="margin-bottom:0;"></p>
+  </div>
+</div>
+</body>
+</html>
+
+
